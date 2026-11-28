@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.7.1] - 2026-11-28
+
+### <!-- 3 -->📚 Documentation
+
+- Record the compiled-Off wall-time gate
+
+### <!-- 4 -->⚡ Performance
+
+- Box the back-off table on first use
+
+### <!-- 7 -->⚙️ Miscellaneous Tasks
+
+- Bump version and internal deps to 0.7.1
+
 ## [0.7.0] - 2026-11-28
 
 ### <!-- 0 -->⛰️  Features
